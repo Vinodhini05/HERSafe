@@ -1,4 +1,4 @@
-const primary = '#ff00ff';
+const primary = 'F49BAB';
 const secondary = '#28A745';
 const accent = '#17A2B8';
 const background = '#F8F9FA';
