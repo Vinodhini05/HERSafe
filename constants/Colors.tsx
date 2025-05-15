@@ -1,5 +1,5 @@
-const primary = 'F49BAB';
-const secondary = '#28A745';
+const primary = '#FF6363';
+const secondary = '#BE3D2A';
 const accent = '#17A2B8';
 const background = '#F8F9FA';
 const text = '#212529';
